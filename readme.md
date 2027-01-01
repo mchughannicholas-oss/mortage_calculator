@@ -1,7 +1,9 @@
 # Mortgage Amortization Calculator (v1)
 
 A modular mortgage amortization calculator with strict separation of concerns. It uses Python `Decimal` arithmetic for internal financial precision, `sqlite3` for local persistence, and provides both a CLI and a Streamlit web interface sharing the same domain engine.
-
+--
+live code: https://mortagecalculator-ntrub2syrgom9r2x22rtpc.streamlit.app/
+--
 ## Architecture
 
 - **`models.py`** — Immutable domain contracts and input validation (`MortgageInput`, `ScheduleRow`, `MortgageSummary`, `PAYMENT_FREQUENCIES`).
