@@ -1,0 +1,23 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Local SQLite database runs
+mortgage_runs.sqlite3
+*.sqlite3
+*.db
+
+# Exported CSV schedules (if generated locally)
+*.csv
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
